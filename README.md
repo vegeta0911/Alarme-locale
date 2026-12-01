@@ -1,6 +1,6 @@
 # alarme-locale
 
-Binaires precompiles (PyInstaller --onefile) du demon `myfox_local_server.py`.
+Binaires precompiles (PyInstaller --onefile) du demon `CentraleFox_Server.py`.
 
 Ce depot ne contient **aucun code source** -- uniquement des binaires Linux prets a l'emploi
 (x86_64, aarch64, armv7l), publies automatiquement a chaque nouvelle version par le workflow
